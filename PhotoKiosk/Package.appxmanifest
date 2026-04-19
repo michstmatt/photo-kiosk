@@ -9,7 +9,7 @@
   <Identity
     Name="ffe1ba2e-46d9-4840-a408-6085c5d2010f"
     Publisher="CN=MattP"
-    Version="1.0.0.0" />
+    Version="1.0.4.0" />
 
   <mp:PhoneIdentity PhoneProductId="ffe1ba2e-46d9-4840-a408-6085c5d2010f" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
 
@@ -45,5 +45,7 @@
 
   <Capabilities>
     <Capability Name="internetClient" />
+    <Capability Name="privateNetworkClientServer"/>
+    <uap:Capability Name="picturesLibrary"/>
   </Capabilities>
 </Package>
